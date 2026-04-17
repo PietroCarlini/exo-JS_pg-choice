@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=New+Rocker&family=Texturina:ital,opsz,wght@0,12..72,100..900;1,12..72,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <script defer src="script/script.js"></script>
+    <title>Exo ....</title>
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <h1>⚔️ Compose ton équipe</h1>
+        <div class="inputs">
+            <input type="text" class="inputChampion" placeholder="Ex: Jinx, Thresh, Yasuo...">
+            <select name="hero" id="hero-selector">
+                <option value="">---</option>
+            </select>
+        </div>
+        <div class="buttons">
+            <button class="btnAjouter">Ajouter au roster</button>
+            <button class="btnReset">Reset your party</button>
+        </div>
+        <div class="pSection">
+            <p class="message"></p>
+            <p>Roster : <span class="compteur">0</span>/5 champions</p>
+        </div>
+        <ul class="liste-champions">
+            <!-- <li>
+                <div class="avatar">
+                    <div class="imgPlayer"></div>
+                    <h2>${name}</h2>
+                    <div class=close>❌</div>
+                </div>
+            </li> -->
+        </ul>
+    </div>
+
+</body>
+
+</html>
